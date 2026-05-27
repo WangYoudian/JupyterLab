@@ -1,0 +1,3 @@
+[submodule "jupyterhub-idle-culler"]
+	path = jupyterhub-idle-culler
+	url = https://github.com/jupyterhub/jupyterhub-idle-culler.git
